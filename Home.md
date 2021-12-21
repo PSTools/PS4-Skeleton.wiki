@@ -6,6 +6,7 @@ Here you can find info on building a homebrew app or game via unity.
 ## Table of Contents  
 [PS4 Save Data](#savedata)  
 [PS4 Media](#media)  
+[PS4 Trophies](#trophies)  
 
 <a name="savedata"/>
 
@@ -22,4 +23,11 @@ Video playback functionality on PS4 is provided via the PS4VideoPlayer class.
 
 #### Prerequisites
 Video files must be placed in the {PS4-Skeleton}\Assets\StreamingAssets folder.
+
+<a name="trophies"/>
+
+### PS4 Trophies
+
+
+
 
